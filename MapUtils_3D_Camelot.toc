@@ -27,6 +27,8 @@
 ## Category-zhTW: 地圖
 ## RequiredDeps: MapUtils
 ## DefaultState: enabled
+## X-Curse-Project-ID: 1925335
+## X-Wago-ID: b6m0d7NP
 ## IconTexture: 134269
 
 core.lua
