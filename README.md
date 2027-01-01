@@ -29,7 +29,7 @@ High-resolution 3D map textures take several hundred megabytes of storage. Keepi
 ## Installation
 
 1. Install and enable **[MapUtils](https://www.curseforge.com/wow/addons/maputils)** first.
-2. Download **MapUtils 3D Maps** from [CurseForge](https://www.curseforge.com/wow/addons/maputils-3d) or [Wago](https://addons.wago.io/addons/maputils-3d), or copy the `MapUtils_3D` folder into your World of Warcraft `Interface/AddOns` directory.
+2. Download **MapUtils 3D Maps** from [CurseForge](https://www.curseforge.com/wow/addons/maputils-3d) or [GitHub Releases](https://github.com/d4kir92/MapUtils_3D/releases), or copy the `MapUtils_3D` folder into your World of Warcraft `Interface/AddOns` directory.
 3. Enable **MapUtils 3D Maps** in the character-selection add-on list.
 4. **Fully restart World of Warcraft** so the client loads the new `.blp` texture files.
 
@@ -39,6 +39,10 @@ High-resolution 3D map textures take several hundred megabytes of storage. Keepi
 2. Go to **Appearance -> Zone map style**.
 3. Select **3D Map** (pure 3D relief map) or **3D + Zoom Mix** (customize Far / Mid / Near transitions between Painted Map, 3D Map, and Minimap Terrain).
 4. Adjust **3D trees** and **3D city roofs** (`Auto-fade`, `Always shown`, `Hidden`, plus opacity) in Settings or via the World Map cogwheel menu.
+
+## License
+
+MapUtils_3D is licensed under the GNU General Public License v3, see `LICENSE`.
 
 ## Author
 
