@@ -1,0 +1,8 @@
+package-as: MapUtils_3D
+
+ignore:
+  - .github
+  - .gitignore
+  - .gitattributes
+  - .pkgmeta-forever
+  - README.md

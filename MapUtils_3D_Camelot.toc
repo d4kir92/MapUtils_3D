@@ -1,0 +1,33 @@
+## Interface: 16001
+
+## Version: 1.0.0
+## Title: MapUtils 3D Maps by |cff55d2ffD4KiR |T132115:16:16:0:0|t 
+## Notes: Optional high-resolution 3D relief map textures for MapUtils (includes 3D terrain, capital city roof cutaways, toggleable trees, deep ocean, and Maelstrom)
+## Notes-deDE: Optionale hochauflösende 3D-Relief-Kartentexturen für MapUtils (inkl. 3D-Terrain, Hauptstadt-Dachschnitten, ein-/ausblendbaren Bäumen, Ozean und Mahlstrom)
+## Notes-esES: Texturas opcionales de mapa 3D en relieve de alta resolución para MapUtils (incluye terreno 3D, cortes de techos en capitales, árboles activables, océano y Vorágine)
+## Notes-esMX: Texturas opcionales de mapa 3D en relieve de alta resolución para MapUtils (incluye terreno 3D, cortes de techos en capitales, árboles activables, océano y Vorágine)
+## Notes-frFR: Textures optionnelles de carte 3D en relief haute résolution pour MapUtils (inclut terrain 3D, coupes de toits des capitales, arbres activables, océan et Maelström)
+## Notes-itIT: Texture opzionali della mappa 3D in rilievo ad alta risoluzione per MapUtils (include terreno 3D, sezioni dei tetti delle capitali, alberi attivabili, oceano e Maelstrom)
+## Notes-koKR: MapUtils용 선택적 고해상도 3D 입체 지도 텍스처 (3D 지형, 대도시 지붕 단면, 나무 표시 전환, 바다 및 혼돈의 소용돌이 포함)
+## Notes-ptBR: Texturas opcionais de mapa 3D em relevo de alta resolução para MapUtils (inclui terreno 3D, cortes de telhados das capitais, árvores alternáveis, oceano e Voragem)
+## Notes-ruRU: Опциональные текстуры 3D-карты высокого разрешения для MapUtils (3D-рельеф, срезы крыш столиц, отключаемые деревья, океан и Водоворот)
+## Notes-zhCN: MapUtils 可选高清 3D 立体地图纹理包（包含 3D 地形、主城屋顶剖面、可切换树木、海洋和大漩涡）
+## Notes-zhTW: MapUtils 可選高畫質 3D 立體地圖紋理包（包含 3D 地形、主城屋頂剖面、可切換樹木、海洋和大漩渦）
+## Author: D4KiR |T132115:16:16:0:0|t
+## Category: Map
+## Category-deDE: Karte
+## Category-esES: Mapa
+## Category-esMX: Mapa
+## Category-frFR: Carte
+## Category-itIT: Mappa
+## Category-koKR: 지도
+## Category-ptBR: Mapa
+## Category-ruRU: Карта
+## Category-zhCN: 地图
+## Category-zhTW: 地圖
+## RequiredDeps: MapUtils
+## DefaultState: enabled
+## IconTexture: 134269
+
+core.lua
+data\forever\map3d.lua
