@@ -1,6 +1,6 @@
 ## Interface: 16001
 
-## Version: 0.1.4
+## Version: 0.1.5
 ## Title: MapUtils 3D Maps by |cff55d2ffD4KiR |T132115:16:16:0:0|t 
 ## Notes: Optional high-resolution 3D relief map textures for MapUtils (includes 3D terrain, capital city roof cutaways, toggleable trees, deep ocean, and Maelstrom)
 ## Notes-deDE: Optionale hochauflösende 3D-Relief-Kartentexturen für MapUtils (inkl. 3D-Terrain, Hauptstadt-Dachschnitten, ein-/ausblendbaren Bäumen, Ozean und Mahlstrom)
