@@ -29,7 +29,7 @@ High-resolution 3D map textures take several hundred megabytes of storage. Keepi
 ## Installation
 
 1. Install and enable **[MapUtils](https://www.curseforge.com/wow/addons/maputils)** first.
-2. Copy the `MapUtils_3D` folder into your World of Warcraft `Interface/AddOns` directory (or install via CurseForge / Wago).
+2. Download **MapUtils 3D Maps** from [CurseForge](https://www.curseforge.com/wow/addons/maputils-3d) or [Wago](https://addons.wago.io/addons/maputils-3d), or copy the `MapUtils_3D` folder into your World of Warcraft `Interface/AddOns` directory.
 3. Enable **MapUtils 3D Maps** in the character-selection add-on list.
 4. **Fully restart World of Warcraft** so the client loads the new `.blp` texture files.
 
