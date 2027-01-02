@@ -2159,6 +2159,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_16_16_b_0_0"},
+	["fog"] = {[0] = "lod0_0_16_16_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_16_16_r_0_0"},
 	["trees"] = {[0] = "lod0_0_16_16_t_0_0"},
 })
@@ -2173,6 +2174,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_16_32_b_0_0"},
+	["fog"] = {[0] = "lod0_0_16_32_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_16_32_r_0_0"},
 	["trees"] = {[0] = "lod0_0_16_32_t_0_0"},
 })
@@ -2187,6 +2189,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_16_48_b_0_0"},
+	["fog"] = {[0] = "lod0_0_16_48_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_16_48_r_0_0"},
 	["trees"] = {[0] = "lod0_0_16_48_t_0_0"},
 })
@@ -2201,6 +2204,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_32_16_b_0_0"},
+	["fog"] = {[0] = "lod0_0_32_16_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_32_16_r_0_0"},
 	["trees"] = {[0] = "lod0_0_32_16_t_0_0"},
 })
@@ -2215,6 +2219,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_32_32_b_0_0"},
+	["fog"] = {[0] = "lod0_0_32_32_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_32_32_r_0_0"},
 	["trees"] = {[0] = "lod0_0_32_32_t_0_0"},
 })
@@ -2229,6 +2234,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 0, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_0_32_48_b_0_0"},
+	["fog"] = {[0] = "lod0_0_32_48_f_0_0"},
 	["roofs"] = {[0] = "lod0_0_32_48_r_0_0"},
 	["trees"] = {[0] = "lod0_0_32_48_t_0_0"},
 })
@@ -2243,6 +2249,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_16_0_b_0_0"},
+	["fog"] = {[0] = "lod0_1_16_0_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_16_0_r_0_0"},
 	["trees"] = {[0] = "lod0_1_16_0_t_0_0"},
 })
@@ -2257,6 +2264,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_16_16_b_0_0"},
+	["fog"] = {[0] = "lod0_1_16_16_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_16_16_r_0_0"},
 	["trees"] = {[0] = "lod0_1_16_16_t_0_0"},
 })
@@ -2271,6 +2279,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_16_32_b_0_0"},
+	["fog"] = {[0] = "lod0_1_16_32_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_16_32_r_0_0"},
 	["trees"] = {[0] = "lod0_1_16_32_t_0_0"},
 })
@@ -2285,6 +2294,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_16_48_b_0_0"},
+	["fog"] = {[0] = "lod0_1_16_48_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_16_48_r_0_0"},
 	["trees"] = {[0] = "lod0_1_16_48_t_0_0"},
 })
@@ -2299,6 +2309,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_32_0_b_0_0"},
+	["fog"] = {[0] = "lod0_1_32_0_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_32_0_r_0_0"},
 	["trees"] = {[0] = "lod0_1_32_0_t_0_0"},
 })
@@ -2313,6 +2324,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_32_16_b_0_0"},
+	["fog"] = {[0] = "lod0_1_32_16_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_32_16_r_0_0"},
 	["trees"] = {[0] = "lod0_1_32_16_t_0_0"},
 })
@@ -2327,6 +2339,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_32_32_b_0_0"},
+	["fog"] = {[0] = "lod0_1_32_32_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_32_32_r_0_0"},
 	["trees"] = {[0] = "lod0_1_32_32_t_0_0"},
 })
@@ -2341,6 +2354,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 1, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_1_32_48_b_0_0"},
+	["fog"] = {[0] = "lod0_1_32_48_f_0_0"},
 	["roofs"] = {[0] = "lod0_1_32_48_r_0_0"},
 	["trees"] = {[0] = "lod0_1_32_48_t_0_0"},
 })
@@ -2355,6 +2369,7 @@ MapUtilsAPI.AddMap3DBlock("forever", 2991, {
 	["maxPixels"] = 115,
 	["priority"] = 0,
 	["base"] = {[0] = "lod0_2991_24_22_b_0_0"},
+	["fog"] = {[0] = "lod0_2991_24_22_f_0_0"},
 	["roofs"] = {[0] = "lod0_2991_24_22_r_0_0"},
 	["trees"] = {[0] = "lod0_2991_24_22_t_0_0"},
 })
